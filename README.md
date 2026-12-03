@@ -71,6 +71,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - **[Carbon Trust Resource Library](https://www.carbontrust.com/resources):** Practical guides, reports, and tools on carbon and sustainability.
 - **[UN Carbon Offset Platform](https://offset.climateneutralnow.org/):** Resources from the United Nations on offsetting emissions.
 - **[Carbon Accounting 101 by World Bank](https://olc.worldbank.org/content/carbon-accounting-101):** Introductory guide to carbon accounting for development professionals.
+- **[ClimateSort](https://climatesort.com/rankings/esg-carbon-software/carbon-accounting-software/):** Independent buyer guide comparing carbon accounting software, with every profile field sourced.
 
 ## Communities & Initiatives
 
