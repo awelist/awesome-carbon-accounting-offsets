@@ -37,6 +37,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - **[Normative](https://normative.io/):** Science-based carbon accounting software aligned with international standards.
 - **[Planetly (by OneTrust)](https://planetly.com/):** Corporate carbon accounting, tracking, and sustainability planning.
 - **[Emitwise](https://emitwise.com/):** Automated carbon accounting and analytics for businesses.
+- **[CBAM Cost Estimator](https://ohesg.com/tool/cbam/cost-estimator/):** Free Chinese-language calculator that turns import volume, embedded emissions, and origin-country carbon price into estimated EU CBAM certificate costs through 2034.
 
 ## Carbon Accounting Standards
 
