@@ -87,3 +87,5 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 ## License
 
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+
+- [cbam-2026-preflight](https://github.com/Arthurdubois-dev/cbam-2026-preflight) - Zero-dependency Python CLI to pre-audit EU CBAM 2026 default-value markups and CN 72xx/76xx/2523 emissions payloads.
