@@ -31,6 +31,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Tools & Platforms
 
+- **[CBAM Factory File](https://cbamfactoryfile.com/calculator):** Browser-based emissions data-preparation software with a free EU CBAM net certificate liability calculator. It helps non-EU exporters prepare CBAM emissions figures; it is not an accredited verifier.
 - **[Pachama](https://pachama.com/):** Carbon offset marketplace using satellite data and AI to verify forest conservation.
 - **[Sylvera](https://www.sylvera.com/):** Carbon credit ratings platform offering data-driven analysis of offset projects.
 - **[Watershed](https://watershed.com/):** End-to-end carbon accounting and reduction platform for companies.
